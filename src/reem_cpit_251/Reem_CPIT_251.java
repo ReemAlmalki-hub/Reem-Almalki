@@ -15,7 +15,7 @@ public class Reem_CPIT_251 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-      System.out.print("Hellow world");
+      System.out.print("Hello world");
       
     }
     
